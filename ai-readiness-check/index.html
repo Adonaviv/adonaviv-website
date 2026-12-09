@@ -4,14 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Free AI Readiness Check for Teams | Adonaviv</title>
-<meta name="description" content="Ten quick questions that show where your team stands with AI and the next step to take. Free, about three minutes, with results right away.">
+<meta name="description" content="Twelve quick questions that show where your team stands with AI and the next step to take. Free, about three minutes, with results right away.">
 <link rel="canonical" href="https://adonaviv.com/ai-readiness-check/">
 <meta name="robots" content="index, follow">
 <meta name="theme-color" content="#1A2D52">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Adonaviv">
 <meta property="og:title" content="Free AI Readiness Check for Teams | Adonaviv">
-<meta property="og:description" content="Ten quick questions that show where your team stands with AI and the next step to take. Free, about three minutes, with results right away.">
+<meta property="og:description" content="Twelve quick questions that show where your team stands with AI and the next step to take. Free, about three minutes, with results right away.">
 <meta property="og:url" content="https://adonaviv.com/ai-readiness-check/">
 <meta property="og:image" content="https://adonaviv.com/og-image.png">
 <meta property="og:image:width" content="1200">
@@ -20,7 +20,7 @@
 <meta property="og:locale" content="en_US">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Free AI Readiness Check for Teams | Adonaviv">
-<meta name="twitter:description" content="Ten quick questions that show where your team stands with AI and the next step to take. Free, about three minutes, with results right away.">
+<meta name="twitter:description" content="Twelve quick questions that show where your team stands with AI and the next step to take. Free, about three minutes, with results right away.">
 <meta name="twitter:image" content="https://adonaviv.com/og-image.png">
 <link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
@@ -498,6 +498,9 @@
   .quiz .for-me{display:none;}
   .quiz.mode-me .for-me{display:inline;}
   .quiz.mode-me .for-team{display:none;}
+  .quiz fieldset.for-me{display:none;}
+  .quiz.mode-me fieldset.for-me{display:block;}
+  .quiz.mode-me fieldset.for-team{display:none;}
   .rc-for{border:0; padding:0; margin:0 0 18px;}
   .rc-for legend{font-weight:700; color:var(--ink); margin-bottom:10px; padding:0;}
   .rc-for-opts{display:flex; gap:12px; flex-wrap:wrap;}
@@ -555,7 +558,7 @@
       <p class="crumbs"><a href="/">Home</a> &middot; <a href="/education/">Education</a> &middot; AI Readiness Check</p>
       <p class="label">Free AI Readiness Check</p>
       <h1>Is your team ready for AI?</h1>
-      <p class="lede">Ten quick questions about how your team works today, or how you work on your own. You'll see where you stand right away, plus the next step we'd recommend. It takes about three minutes, and you don't need to sign up to see your result.</p>
+      <p class="lede">Twelve quick questions about how your team works today, or how you work on your own. You'll see where you stand right away, plus the next step we'd recommend. It takes about three minutes, and you don't need to sign up to see your result.</p>
     </div>
   </section>
 
@@ -571,6 +574,8 @@
         <input type="hidden" name="areas" id="f-areas">
         <input type="hidden" name="stage" id="f-stage" value="Started, not finished">
         <input type="hidden" name="event" id="f-event">
+        <input type="hidden" name="about" id="f-about">
+        <input type="hidden" name="challenge" id="f-challenge">
         <p class="hp"><label>Leave this empty <input name="company-website" tabindex="-1" autocomplete="off"></label></p>
         <p class="label" id="rc-label">Before You Start</p>
         <h2 id="rc-h">Where should we send your results?</h2>
@@ -605,18 +610,22 @@
             <label><input type="radio" name="who" value="Just me"> Just me</label>
           </div>
         </fieldset>
-        <fieldset><legend><span class="q-num">Question 1 of 10</span><span class="for-team">How often does your team use AI tools in daily work?</span><span class="for-me">How often do you use AI tools in your daily work?</span></legend><div class="opts"><label><input type="radio" name="q1" value="0" required> Never</label><label><input type="radio" name="q1" value="1" required> <span class="for-team">A few people try it now and then</span><span class="for-me">I've tried it once or twice</span></label><label><input type="radio" name="q1" value="2" required> <span class="for-team">Some people use it every week</span><span class="for-me">A few times a week</span></label><label><input type="radio" name="q1" value="3" required> <span class="for-team">Most people use it every day</span><span class="for-me">Every day</span></label></div></fieldset>
-        <fieldset><legend><span class="q-num">Question 2 of 10</span><span class="for-team">Does your organization have guidance on which AI tools are allowed and what information can go into them?</span><span class="for-me">Do you know which AI tools your workplace allows and what information should stay out of them?</span></legend><div class="opts"><label><input type="radio" name="q2" value="0" required> <span class="for-team">No guidance at all</span><span class="for-me">No idea</span></label><label><input type="radio" name="q2" value="1" required> <span class="for-team">Informal, word of mouth</span><span class="for-me">I have a rough sense</span></label><label><input type="radio" name="q2" value="2" required> <span class="for-team">Written, but not widely known</span><span class="for-me">I know the basics</span></label><label><input type="radio" name="q2" value="3" required> <span class="for-team">Written, shared, and followed</span><span class="for-me">Yes, and I follow clear rules</span></label></div></fieldset>
-        <fieldset><legend><span class="q-num">Question 3 of 10</span><span class="for-team">How comfortable is your team with everyday digital tools like email, shared documents, and online forms?</span><span class="for-me">How comfortable are you with everyday digital tools like email, shared documents, and online forms?</span></legend><div class="opts"><label><input type="radio" name="q3" value="0" required> <span class="for-team">Many people struggle</span><span class="for-me">I often struggle</span></label><label><input type="radio" name="q3" value="1" required> <span class="for-team">Comfort is mixed</span><span class="for-me">Somewhat comfortable</span></label><label><input type="radio" name="q3" value="2" required> <span class="for-team">Most are comfortable</span><span class="for-me">Comfortable</span></label><label><input type="radio" name="q3" value="3" required> <span class="for-team">Nearly everyone is comfortable</span><span class="for-me">Very comfortable</span></label></div></fieldset>
-        <fieldset><legend><span class="q-num">Question 4 of 10</span><span class="for-team">Has anyone on your team had training on AI?</span><span class="for-me">Have you had any training on AI?</span></legend><div class="opts"><label><input type="radio" name="q4" value="0" required> <span class="for-team">No one</span><span class="for-me">None</span></label><label><input type="radio" name="q4" value="1" required> <span class="for-team">Only what people taught themselves</span><span class="for-me">Only what I taught myself</span></label><label><input type="radio" name="q4" value="2" required> <span class="for-team">A few people</span><span class="for-me">A short session or course</span></label><label><input type="radio" name="q4" value="3" required> <span class="for-team">Most of the team</span><span class="for-me">Structured training</span></label></div></fieldset>
-        <fieldset><legend><span class="q-num">Question 5 of 10</span><span class="for-team">When someone uses AI, do they check the output for accuracy before using it?</span><span class="for-me">When you use AI, do you check the output for accuracy before using it?</span></legend><div class="opts"><label><input type="radio" name="q5" value="0" required> Not sure how to check</label><label><input type="radio" name="q5" value="1" required> Sometimes</label><label><input type="radio" name="q5" value="2" required> Usually</label><label><input type="radio" name="q5" value="3" required> <span class="for-team">Always, with a clear process</span><span class="for-me">Always, with a routine</span></label></div></fieldset>
-        <fieldset><legend><span class="q-num">Question 6 of 10</span><span class="for-team">How much of your repetitive work is still done by hand?</span><span class="for-me">How much of your repetitive work do you still do by hand?</span></legend><div class="opts"><label><input type="radio" name="q6" value="0" required> Almost all of it</label><label><input type="radio" name="q6" value="1" required> Most of it, with a few templates</label><label><input type="radio" name="q6" value="2" required> Some of it is automated</label><label><input type="radio" name="q6" value="3" required> Most of it is automated</label></div></fieldset>
-        <fieldset><legend><span class="q-num">Question 7 of 10</span><span class="for-team">Do you know where AI could save your team the most time?</span><span class="for-me">Do you know where AI could save you the most time?</span></legend><div class="opts"><label><input type="radio" name="q7" value="0" required> No idea yet</label><label><input type="radio" name="q7" value="1" required> A few guesses</label><label><input type="radio" name="q7" value="2" required> Some tasks identified</label><label><input type="radio" name="q7" value="3" required> A clear, prioritized list</label></div></fieldset>
-        <fieldset><legend><span class="q-num">Question 8 of 10</span><span class="for-team">How does leadership feel about AI?</span><span class="for-me">How do the people you work with or for feel about AI?</span></legend><div class="opts"><label><input type="radio" name="q8" value="0" required> Skeptical or uninterested</label><label><input type="radio" name="q8" value="1" required> Curious</label><label><input type="radio" name="q8" value="2" required> Supportive</label><label><input type="radio" name="q8" value="3" required> <span class="for-team">Actively leading the effort</span><span class="for-me">Actively encouraging it</span></label></div></fieldset>
-        <fieldset><legend><span class="q-num">Question 9 of 10</span><span class="for-team">Where does your team's information live?</span><span class="for-me">Where does your work information live?</span></legend><div class="opts"><label><input type="radio" name="q9" value="0" required> <span class="for-team">Paper or scattered across people</span><span class="for-me">Paper or in my head</span></label><label><input type="radio" name="q9" value="1" required> Spread across email and personal files</label><label><input type="radio" name="q9" value="2" required> Mostly in shared systems</label><label><input type="radio" name="q9" value="3" required> <span class="for-team">Organized systems everyone trusts</span><span class="for-me">Organized systems I trust</span></label></div></fieldset>
-        <fieldset><legend><span class="q-num">Question 10 of 10</span><span class="for-team">When your organization adopts a new tool, how does it usually go?</span><span class="for-me">When you start using a new tool, how does it usually go?</span></legend><div class="opts"><label><input type="radio" name="q10" value="0" required> It rarely sticks</label><label><input type="radio" name="q10" value="1" required> Slow and uneven</label><label><input type="radio" name="q10" value="2" required> <span class="for-team">It works with some support</span><span class="for-me">Fine with some help</span></label><label><input type="radio" name="q10" value="3" required> <span class="for-team">Smooth, with training and a plan</span><span class="for-me">Smooth, I pick it up quickly</span></label></div></fieldset>
+        <fieldset><legend><span class="q-num">Question 1 of 12</span><span class="for-team">How often does your team use AI tools in daily work?</span><span class="for-me">How often do you use AI tools in your daily work?</span></legend><div class="opts"><label><input type="radio" name="q1" value="0" required> Never</label><label><input type="radio" name="q1" value="1" required> <span class="for-team">A few people try it now and then</span><span class="for-me">I've tried it once or twice</span></label><label><input type="radio" name="q1" value="2" required> <span class="for-team">Some people use it every week</span><span class="for-me">A few times a week</span></label><label><input type="radio" name="q1" value="3" required> <span class="for-team">Most people use it every day</span><span class="for-me">Every day</span></label></div></fieldset>
+        <fieldset><legend><span class="q-num">Question 2 of 12</span><span class="for-team">Does your organization have guidance on which AI tools are allowed and what information can go into them?</span><span class="for-me">Do you know which AI tools your workplace allows and what information should stay out of them?</span></legend><div class="opts"><label><input type="radio" name="q2" value="0" required> <span class="for-team">No guidance at all</span><span class="for-me">No idea</span></label><label><input type="radio" name="q2" value="1" required> <span class="for-team">Informal, word of mouth</span><span class="for-me">I have a rough sense</span></label><label><input type="radio" name="q2" value="2" required> <span class="for-team">Written, but not widely known</span><span class="for-me">I know the basics</span></label><label><input type="radio" name="q2" value="3" required> <span class="for-team">Written, shared, and followed</span><span class="for-me">Yes, and I follow clear rules</span></label></div></fieldset>
+        <fieldset><legend><span class="q-num">Question 3 of 12</span><span class="for-team">How comfortable is your team with everyday digital tools like email, shared documents, and online forms?</span><span class="for-me">How comfortable are you with everyday digital tools like email, shared documents, and online forms?</span></legend><div class="opts"><label><input type="radio" name="q3" value="0" required> <span class="for-team">Many people struggle</span><span class="for-me">I often struggle</span></label><label><input type="radio" name="q3" value="1" required> <span class="for-team">Comfort is mixed</span><span class="for-me">Somewhat comfortable</span></label><label><input type="radio" name="q3" value="2" required> <span class="for-team">Most are comfortable</span><span class="for-me">Comfortable</span></label><label><input type="radio" name="q3" value="3" required> <span class="for-team">Nearly everyone is comfortable</span><span class="for-me">Very comfortable</span></label></div></fieldset>
+        <fieldset><legend><span class="q-num">Question 4 of 12</span><span class="for-team">Has anyone on your team had training on AI?</span><span class="for-me">Have you had any training on AI?</span></legend><div class="opts"><label><input type="radio" name="q4" value="0" required> <span class="for-team">No one</span><span class="for-me">None</span></label><label><input type="radio" name="q4" value="1" required> <span class="for-team">Only what people taught themselves</span><span class="for-me">Only what I taught myself</span></label><label><input type="radio" name="q4" value="2" required> <span class="for-team">A few people</span><span class="for-me">A short session or course</span></label><label><input type="radio" name="q4" value="3" required> <span class="for-team">Most of the team</span><span class="for-me">Structured training</span></label></div></fieldset>
+        <fieldset><legend><span class="q-num">Question 5 of 12</span><span class="for-team">When someone uses AI, do they check the output for accuracy before using it?</span><span class="for-me">When you use AI, do you check the output for accuracy before using it?</span></legend><div class="opts"><label><input type="radio" name="q5" value="0" required> Not sure how to check</label><label><input type="radio" name="q5" value="1" required> Sometimes</label><label><input type="radio" name="q5" value="2" required> Usually</label><label><input type="radio" name="q5" value="3" required> <span class="for-team">Always, with a clear process</span><span class="for-me">Always, with a routine</span></label></div></fieldset>
+        <fieldset><legend><span class="q-num">Question 6 of 12</span><span class="for-team">How much of your repetitive work is still done by hand?</span><span class="for-me">How much of your repetitive work do you still do by hand?</span></legend><div class="opts"><label><input type="radio" name="q6" value="0" required> Almost all of it</label><label><input type="radio" name="q6" value="1" required> Most of it, with a few templates</label><label><input type="radio" name="q6" value="2" required> Some of it is automated</label><label><input type="radio" name="q6" value="3" required> Most of it is automated</label></div></fieldset>
+        <fieldset><legend><span class="q-num">Question 7 of 12</span><span class="for-team">Do you know where AI could save your team the most time?</span><span class="for-me">Do you know where AI could save you the most time?</span></legend><div class="opts"><label><input type="radio" name="q7" value="0" required> No idea yet</label><label><input type="radio" name="q7" value="1" required> A few guesses</label><label><input type="radio" name="q7" value="2" required> Some tasks identified</label><label><input type="radio" name="q7" value="3" required> A clear, prioritized list</label></div></fieldset>
+        <fieldset><legend><span class="q-num">Question 8 of 12</span><span class="for-team">How does leadership feel about AI?</span><span class="for-me">How do the people you work with or for feel about AI?</span></legend><div class="opts"><label><input type="radio" name="q8" value="0" required> Skeptical or uninterested</label><label><input type="radio" name="q8" value="1" required> Curious</label><label><input type="radio" name="q8" value="2" required> Supportive</label><label><input type="radio" name="q8" value="3" required> <span class="for-team">Actively leading the effort</span><span class="for-me">Actively encouraging it</span></label></div></fieldset>
+        <fieldset><legend><span class="q-num">Question 9 of 12</span><span class="for-team">Where does your team's information live?</span><span class="for-me">Where does your work information live?</span></legend><div class="opts"><label><input type="radio" name="q9" value="0" required> <span class="for-team">Paper or scattered across people</span><span class="for-me">Paper or in my head</span></label><label><input type="radio" name="q9" value="1" required> Spread across email and personal files</label><label><input type="radio" name="q9" value="2" required> Mostly in shared systems</label><label><input type="radio" name="q9" value="3" required> <span class="for-team">Organized systems everyone trusts</span><span class="for-me">Organized systems I trust</span></label></div></fieldset>
+        <fieldset><legend><span class="q-num">Question 10 of 12</span><span class="for-team">When your organization adopts a new tool, how does it usually go?</span><span class="for-me">When you start using a new tool, how does it usually go?</span></legend><div class="opts"><label><input type="radio" name="q10" value="0" required> It rarely sticks</label><label><input type="radio" name="q10" value="1" required> Slow and uneven</label><label><input type="radio" name="q10" value="2" required> <span class="for-team">It works with some support</span><span class="for-me">Fine with some help</span></label><label><input type="radio" name="q10" value="3" required> <span class="for-team">Smooth, with training and a plan</span><span class="for-me">Smooth, I pick it up quickly</span></label></div></fieldset>
+        <fieldset class="rc-extra for-team"><legend><span class="q-num">Question 11 of 12</span>What kind of organization is this?</legend><div class="opts"><label><input type="radio" name="about_team" value="Manufacturing or trades" required> Manufacturing or trades</label><label><input type="radio" name="about_team" value="College, university, or school" required> College, university, or school</label><label><input type="radio" name="about_team" value="Government or public office" required> Government or public office</label><label><input type="radio" name="about_team" value="Small business" required> Small business</label><label><input type="radio" name="about_team" value="Nonprofit or faith organization" required> Nonprofit or faith organization</label><label><input type="radio" name="about_team" value="Other" required> Other</label></div></fieldset>
+        <fieldset class="rc-extra for-me"><legend><span class="q-num">Question 11 of 12</span>Which best describes your work?</legend><div class="opts"><label><input type="radio" name="about_me" value="Employee or staff" required> Employee or staff</label><label><input type="radio" name="about_me" value="Manager or team lead" required> Manager or team lead</label><label><input type="radio" name="about_me" value="Business owner or self employed" required> Business owner or self employed</label><label><input type="radio" name="about_me" value="Educator" required> Educator</label><label><input type="radio" name="about_me" value="Student or job seeker" required> Student or job seeker</label><label><input type="radio" name="about_me" value="Other" required> Other</label></div></fieldset>
+        <fieldset class="rc-extra for-team"><legend><span class="q-num">Question 12 of 12</span>What is your team's biggest challenge with AI right now?</legend><div class="opts"><label><input type="radio" name="challenge_team" value="Getting people to actually use it" required> Getting people to actually use it</label><label><input type="radio" name="challenge_team" value="Knowing what is safe to share" required> Knowing what is safe to share</label><label><input type="radio" name="challenge_team" value="Finding time to train" required> Finding time to train</label><label><input type="radio" name="challenge_team" value="Knowing where to start" required> Knowing where to start</label><label><input type="radio" name="challenge_team" value="Getting leadership on board" required> Getting leadership on board</label></div></fieldset>
+        <fieldset class="rc-extra for-me"><legend><span class="q-num">Question 12 of 12</span>What is your biggest challenge with AI right now?</legend><div class="opts"><label><input type="radio" name="challenge_me" value="Knowing where to start" required> Knowing where to start</label><label><input type="radio" name="challenge_me" value="Knowing what is safe to share" required> Knowing what is safe to share</label><label><input type="radio" name="challenge_me" value="Finding time to learn" required> Finding time to learn</label><label><input type="radio" name="challenge_me" value="Getting useful answers, not generic ones" required> Getting useful answers, not generic ones</label><label><input type="radio" name="challenge_me" value="Keeping up with changes" required> Keeping up with changes</label></div></fieldset>
         <div class="quiz-foot">
-          <p class="quiz-progress" id="quiz-progress" aria-live="polite">0 of 10 answered</p>
+          <p class="quiz-progress" id="quiz-progress" aria-live="polite">0 of 12 answered</p>
           <button class="btn" type="submit" id="quiz-submit">See My Results</button>
         </div>
         <p class="form-note" id="quiz-note" hidden>Please answer every question to see your results.</p>
@@ -656,7 +665,10 @@
 <script>
 (function(){
   var start=document.getElementById('rc-form'), form=document.getElementById('quiz'); if(!start||!form) return;
-  var qs=form.querySelectorAll('fieldset:not(.rc-for)'), total=qs.length;
+  var qs=form.querySelectorAll('fieldset:not(.rc-for):not(.rc-extra)');
+  function extras(){ return form.querySelectorAll('fieldset.rc-extra.'+(mode==='me'?'for-me':'for-team')); }
+  function pick(f){ var c=f.querySelector('input:checked'); return c?c.value:''; }
+  var total=qs.length+2;
   var prog=document.getElementById('quiz-progress'), note=document.getElementById('quiz-note');
   var size=document.getElementById('rc-size'), sizeField=document.getElementById('rc-size-field');
   var result=document.getElementById('result'), sent=document.getElementById('rc-sent'), sentText=document.getElementById('rc-sent-text');
@@ -681,7 +693,7 @@
   function postAnonymous(){
     var d=new URLSearchParams(); d.append('form-name','readiness-check');
     d.append('subject','Adonaviv readiness check result, no contact details');
-    ['score','result','answers','areas','event'].forEach(function(k){ d.append(k,document.getElementById('f-'+k).value); });
+    ['score','result','answers','areas','event','about','challenge'].forEach(function(k){ d.append(k,document.getElementById('f-'+k).value); });
     d.append('check_for', mode==='me'?'Just me':'My team'); d.append('stage','Completed, no contact details');
     return postData(d);
   }
@@ -695,7 +707,7 @@
     if(!start.checkValidity()){ start.reportValidity(); return; }
     if(eventMode && result.hidden){
       postStart().catch(function(){});
-      start.hidden=true; show(form); var first=form.querySelector('fieldset:not(.rc-for) input'); if(first) first.focus({preventScroll:true});
+      start.hidden=true; show(form); var first=form.querySelector('fieldset:not(.rc-for):not(.rc-extra) input'); if(first) first.focus({preventScroll:true});
       return;
     }
     // website mode, after the result: email me my results
@@ -705,7 +717,8 @@
       .catch(function(){ btn.disabled=false; rn.hidden=false; rn.textContent='We could not send that just now. Please email hello@adonaviv.com and we will send your results.'; });
   });
 
-  function answered(){ var n=0; [].forEach.call(qs,function(f){ if(f.querySelector('input:checked')) n++; }); return n; }
+  function unanswered(){ return [].slice.call(qs).concat([].slice.call(extras())).filter(function(f){ return !f.querySelector('input:checked'); }); }
+  function answered(){ return total-unanswered().length; }
   form.addEventListener('change',function(e){ if(e.target.name==='who') return; prog.textContent=answered()+' of '+total+' answered'; note.hidden=true; });
   var tiers={team:[
     {max:10,title:'Getting started',body:'Your team is at the beginning. That is common, and it is the easiest place to make fast progress. The first goal is comfort with everyday digital tools and a few safe, simple uses of AI.',next:'Start with AI Workforce Readiness for Employers. It begins with a readiness baseline for every role, including people still building comfort with digital tools, then trains to the gaps it finds.',link:'/team-training/',cta:'See Team Training'},
@@ -716,9 +729,21 @@
     {max:20,title:'Building momentum',body:'You already use AI, but mostly self taught. The next step is a reliable method: better prompts, checking the output, and knowing where AI saves you the most time.',next:'AI for Working Professionals gives you that method and has you practice it on your own work.',link:'/education/#working-professionals',cta:'See AI for Working Professionals'},
     {max:30,title:'Ready to scale',body:'You have strong AI habits. The opportunity now is turning them into tools: reusable assistants, templates, and automations built around your own work.',next:'Systems and automation built around how you work, or a workshop to bring the people around you up to speed.',link:'/systems/',cta:'See Systems and Automation'}
   ]};
+  var CH={
+    'Getting people to actually use it':'Since getting people to use it is your biggest challenge, we build the training around tasks your team already does and measure the change before and after.',
+    'Knowing what is safe to share':'Since knowing what is safe to share is your biggest challenge, we start with simple written rules for which tools to use and what stays out of them.',
+    'Finding time to train':'Since time is your biggest challenge, sessions are short, scheduled around your workday or shifts, and built on work your team has to do anyway.',
+    'Knowing where to start':'Since knowing where to start is your biggest challenge, we begin with a short baseline of every role so you know where AI will help first.',
+    'Getting leadership on board':'Since leadership support is your biggest challenge, we can open with a short briefing for leaders on the risks, the costs, and the time AI can save.',
+    'Finding time to learn':'Since time is your biggest challenge, you practice on work you already have to do, so learning saves time instead of costing it.',
+    'Getting useful answers, not generic ones':'Since generic answers are your biggest challenge, you learn how to give AI the context it needs and how to check what it gives back.',
+    'Keeping up with changes':'Since keeping up is your biggest challenge, you learn a simple routine for testing new tools on your own work, so you keep up without chasing every headline.'
+  };
+  var CH_ME={'Knowing where to start':'Since knowing where to start is your biggest challenge, we begin with the basics and a short list of uses that fit your own work.',
+    'Knowing what is safe to share':'Since knowing what is safe to share is your biggest challenge, you learn clear rules for which tools to use and what to keep out of them.'};
   form.addEventListener('submit',function(e){
     e.preventDefault();
-    if(answered()<total){ note.hidden=false; var first=[].filter.call(qs,function(f){return !f.querySelector('input:checked');})[0]; if(first) first.querySelector('input').focus(); return; }
+    if(answered()<total){ note.hidden=false; var first=unanswered()[0]; if(first) first.querySelector('input').focus(); return; }
     var score=0, ans=[];
     [].forEach.call(qs,function(f,i){ var c=f.querySelector('input:checked'); score+=Number(c.value); var vis=c.parentNode.querySelector(mode==='me'?'.for-me':'.for-team'); ans.push('Q'+(i+1)+': '+(vis||c.parentNode).textContent.trim()); });
     var max=total*3, t=tiers[mode].filter(function(x){return score<=x.max;})[0];
@@ -746,7 +771,10 @@
     document.getElementById('g-score').textContent=score;
     var circ=2*Math.PI*52; var g=document.getElementById('g-fill'); g.style.strokeDasharray=(circ*score/max).toFixed(1)+' '+circ.toFixed(1);
     document.getElementById('result-body').textContent=t.body;
-    document.getElementById('result-next').textContent=t.next;
+    var ex=extras(), about=pick(ex[0]), chal=pick(ex[1]), cl=(mode==='me'&&CH_ME[chal])||CH[chal]||'';
+    document.getElementById('result-next').textContent=t.next+(cl?' '+cl:'');
+    document.getElementById('f-about').value=about;
+    document.getElementById('f-challenge').value=chal;
     var l=document.getElementById('result-link'); l.href=t.link; l.textContent=t.cta;
     document.getElementById('f-score').value=score+' of '+max;
     document.getElementById('f-result').value=t.title;
